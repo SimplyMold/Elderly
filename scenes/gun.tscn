@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://bhql0xdvll4i"]
+
+[ext_resource type="PackedScene" uid="uid://d2qcv60sxsqf0" path="res://gun/hunting_rifle.glb" id="1_x77fm"]
+
+[node name="Sketchfab_Scene" unique_id=1894699539 instance=ExtResource("1_x77fm")]

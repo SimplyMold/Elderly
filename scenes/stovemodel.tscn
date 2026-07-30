@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://ctq2kq568kyfy"]
+
+[ext_resource type="PackedScene" uid="uid://cbpbexm4tfd5c" path="res://Textures/portable_kitchen_stove.glb" id="1_a8xkv"]
+
+[node name="Sketchfab_Scene" unique_id=1444445922 instance=ExtResource("1_a8xkv")]

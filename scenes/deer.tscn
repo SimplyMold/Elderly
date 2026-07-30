@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dp7gte0khbpr3"]
+
+[ext_resource type="Script" uid="uid://cjggmorpx8p82" path="res://scripts/deer.gd" id="1_1shfv"]
+[ext_resource type="PackedScene" uid="uid://cfkvpm3r2ayrr" path="res://scenes/meat.tscn" id="2_u3xnd"]
+[ext_resource type="PackedScene" uid="uid://ct2ch40g4248" path="res://scenes/deerfab.tscn" id="3_7c7n6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c56jd"]
+size = Vector3(1.0214844, 1.8419914, 2.2125244)
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1526237631 groups=["deer"]]
+script = ExtResource("1_1shfv")
+meat_scene = ExtResource("2_u3xnd")
+deer_scene = null
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=49890014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0107421875, 0.9124547, 0.3270874)
+shape = SubResource("BoxShape3D_c56jd")
+
+[node name="DeerModel" parent="." unique_id=771281361 instance=ExtResource("3_7c7n6")]
+
+[node name="Timer" type="Timer" parent="." unique_id=1636102294]

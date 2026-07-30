@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bn481ye2en4lq"]
+
+[ext_resource type="PackedScene" uid="uid://dr6tmg7d0nica" path="res://Textures/simple_lowpoly_meat.glb" id="1_d66cu"]
+
+[node name="Sketchfab_Scene" unique_id=1153213774 instance=ExtResource("1_d66cu")]
+
+[node name="GrilledMeat_Grilled_0" parent="Sketchfab_model/Meat_fbx/RootNode/GrilledMeat" parent_id_path=PackedInt32Array(1555868840) index="0" unique_id=1113393541]
+transform = Transform3D(1.0518157, 0, 0, 0, 1, 0, 0, 0, 0.99295026, 0, 0, 0)

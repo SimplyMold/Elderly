@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dounj8unb5plt"]
+
+[ext_resource type="PackedScene" uid="uid://bvapxy8v37h77" path="res://patch_of_grass.glb" id="1_881no"]
+
+[node name="Sketchfab_Scene" unique_id=1503875107 instance=ExtResource("1_881no")]

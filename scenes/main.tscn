@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://0hnoenmoy651"]
+
+[ext_resource type="Script" uid="uid://dt5s35edw3w1e" path="res://scripts/main_menu.gd" id="1_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://dv3rk6v4n5nu1" path="res://vecteezy_dark-mysterious-forest-path-with-fog-spooky-woodland-scene_55790138.jpeg" id="2_sugp2"]
+
+[node name="MainMenu" type="Control" unique_id=1467693205]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0wfyh")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1887608179]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_sugp2")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1102366011]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -59.0
+offset_top = -256.0
+offset_right = 456.0
+offset_bottom = 262.0
+grow_vertical = 2
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 100
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 100
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=954373687]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1237142745]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.604711, 0.09464771, 0, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 96
+text = "Elderly"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1871895803]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Start Game"
+
+[node name="OptionsButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=289844544]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Options"
+
+[node name="ExitButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1494948949]
+layout_mode = 2
+theme_override_font_sizes/font_size = 36
+text = "Exit Game"
