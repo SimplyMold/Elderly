@@ -13,7 +13,7 @@ config_version=5
 config/name="Elderly"
 run/main_scene="uid://0hnoenmoy651"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://trees/icon.svg"
 
 [display]
 

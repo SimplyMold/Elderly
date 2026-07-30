@@ -13,9 +13,9 @@
 [ext_resource type="Texture2D" uid="uid://b2xq3gw4mribx" path="res://Textures/portable_kitchen_stove_1.png" id="9_x4vn4"]
 [ext_resource type="Texture2D" uid="uid://b3fmvbyvtjke6" path="res://Textures/portable_kitchen_stove_2.png" id="10_nlmqu"]
 [ext_resource type="PackedScene" uid="uid://d4atyw82jpa56" path="res://scenes/grandma.tscn" id="12_c56jd"]
-[ext_resource type="Texture2D" uid="uid://bkp7h14mnqia3" path="res://realistic_trees_collection_15.png" id="14_17bgp"]
-[ext_resource type="Texture2D" uid="uid://wbconui6bh8d" path="res://realistic_trees_collection_16.png" id="15_l5ibm"]
-[ext_resource type="Texture2D" uid="uid://deypsa2i7hs2" path="res://realistic_trees_collection_17.png" id="16_litog"]
+[ext_resource type="Texture2D" uid="uid://bkp7h14mnqia3" path="res://trees/realistic_trees_collection_15.png" id="14_17bgp"]
+[ext_resource type="Texture2D" uid="uid://wbconui6bh8d" path="res://trees/realistic_trees_collection_16.png" id="15_l5ibm"]
+[ext_resource type="Texture2D" uid="uid://deypsa2i7hs2" path="res://trees/realistic_trees_collection_17.png" id="16_litog"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_e7ka0"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)

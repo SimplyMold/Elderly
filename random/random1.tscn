@@ -1,5 +1,5 @@
 [gd_scene format=3 uid="uid://dlxbu3xn8ur8k"]
 
-[ext_resource type="PackedScene" uid="uid://bm28x3bbtxjtd" path="res://realistic_trees_collection.glb" id="1_eumri"]
+[ext_resource type="PackedScene" uid="uid://bm28x3bbtxjtd" path="res://trees/realistic_trees_collection.glb" id="1_eumri"]
 
 [node name="Sketchfab_Scene" unique_id=386255951 instance=ExtResource("1_eumri")]

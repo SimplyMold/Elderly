@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bhww6xxjq7q4c"
-path.s3tc="res://.godot/imported/patch_of_grass_0.png-92502ba2c12f0bffb6a1f26c7da6c45b.s3tc.ctex"
+uid="uid://7jn5bettxx0t"
+path.s3tc="res://.godot/imported/realistic_trees_collection_0.png-c70b5b7208c96ac96038a089d7e50e21.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "c2af12dce2477587cd836df96b2e01f9"
+"md5": "6c6b81a1acefce1b19628d33b6aa7eb6"
 }
 
 [deps]
 
-source_file="res://patch_of_grass_0.png"
-dest_files=["res://.godot/imported/patch_of_grass_0.png-92502ba2c12f0bffb6a1f26c7da6c45b.s3tc.ctex"]
+source_file="res://trees/realistic_trees_collection_0.png"
+dest_files=["res://.godot/imported/realistic_trees_collection_0.png-c70b5b7208c96ac96038a089d7e50e21.s3tc.ctex"]
 
 [params]
 
