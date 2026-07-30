@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dma5ycufu30v"
-path.s3tc="res://.godot/imported/realistic_trees_collection_7.png-b018e1fa6fbe347acd3fcac6782cb8d9.s3tc.ctex"
+uid="uid://dsf0mro8d60dl"
+path.s3tc="res://.godot/imported/realistic_trees_collection_1.png-a17038f7a9f7d042079c326edf512e14.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://realistic_trees_collection_7.png"
-dest_files=["res://.godot/imported/realistic_trees_collection_7.png-b018e1fa6fbe347acd3fcac6782cb8d9.s3tc.ctex"]
+source_file="res://trees/realistic_trees_collection_1.png"
+dest_files=["res://.godot/imported/realistic_trees_collection_1.png-a17038f7a9f7d042079c326edf512e14.s3tc.ctex"]
 
 [params]
 
@@ -30,7 +30,7 @@ compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=1
-roughness/src_normal="res://realistic_trees_collection_7.png"
+roughness/src_normal="res://realistic_trees_collection_1.png"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2

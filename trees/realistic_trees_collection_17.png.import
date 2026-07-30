@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dfa17jh46nhjj"
-path.s3tc="res://.godot/imported/realistic_trees_collection_9.png-d9aa06a118a4e6b65fab37c7b3e87f37.s3tc.ctex"
+uid="uid://deypsa2i7hs2"
+path.s3tc="res://.godot/imported/realistic_trees_collection_17.png-04ecf27dec0434ae3bedda901808d915.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "13fe3f7a692807b62992c680d137ce24"
+"md5": "7167d6368c97ad1af5f909dff70d495a"
 }
 
 [deps]
 
-source_file="res://realistic_trees_collection_9.png"
-dest_files=["res://.godot/imported/realistic_trees_collection_9.png-d9aa06a118a4e6b65fab37c7b3e87f37.s3tc.ctex"]
+source_file="res://trees/realistic_trees_collection_17.png"
+dest_files=["res://.godot/imported/realistic_trees_collection_17.png-04ecf27dec0434ae3bedda901808d915.s3tc.ctex"]
 
 [params]
 
@@ -25,12 +25,12 @@ compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
-compress/normal_map=0
+compress/normal_map=1
 compress/channel_pack=0
 mipmaps/generate=true
 mipmaps/limit=-1
-roughness/mode=0
-roughness/src_normal=""
+roughness/mode=1
+roughness/src_normal="res://realistic_trees_collection_17.png"
 process/channel_remap/red=0
 process/channel_remap/green=1
 process/channel_remap/blue=2

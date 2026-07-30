@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dookwvul3346d"
-path.s3tc="res://.godot/imported/realistic_trees_collection_6.png-ad6c5d5adcedd55315f0ac05eb94b534.s3tc.ctex"
+uid="uid://wbconui6bh8d"
+path.s3tc="res://.godot/imported/realistic_trees_collection_16.png-57cef4ad385f5448d0731f7168f178c8.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://realistic_trees_collection_6.png"
-dest_files=["res://.godot/imported/realistic_trees_collection_6.png-ad6c5d5adcedd55315f0ac05eb94b534.s3tc.ctex"]
+source_file="res://trees/realistic_trees_collection_16.png"
+dest_files=["res://.godot/imported/realistic_trees_collection_16.png-57cef4ad385f5448d0731f7168f178c8.s3tc.ctex"]
 
 [params]
 
