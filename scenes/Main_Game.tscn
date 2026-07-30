@@ -1740,7 +1740,25 @@ transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 30409.86, 0, 0)
 transform = Transform3D(0.99998355, 0.005179007, -0.0025028612, -0.0051802117, 0.99998635, -0.00047555007, 0.002500366, 0.0004885029, 0.99999684, 0, 0, 0)
 mesh = SubResource("ArrayMesh_nnufw")
 
+[node name="Tree EZTree1_Large009_leaves_009_1" type="MeshInstance3D" parent="2503230404c048ac8f52c7790943fd2a_fbx/RootNode/Tree" unique_id=503827256]
+transform = Transform3D(0.99998355, 0.0051790075, -0.0025028614, -0.0051802117, 0.99998635, -0.00047555007, 0.002500366, 0.0004885029, 0.99999684, 0, 0, 0)
+mesh = SubResource("ArrayMesh_nnufw")
+
 [node name="Tree EZTree1_Large009_branches_009_0" type="MeshInstance3D" parent="2503230404c048ac8f52c7790943fd2a_fbx/RootNode/Tree" unique_id=1507419353]
+mesh = SubResource("ArrayMesh_hm5n3")
+
+[node name="Tree3" type="Node3D" parent="2503230404c048ac8f52c7790943fd2a_fbx/RootNode" unique_id=539520336]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 1395.572, 0, 0)
+
+[node name="Tree EZTree1_Large009_leaves_009_0" type="MeshInstance3D" parent="2503230404c048ac8f52c7790943fd2a_fbx/RootNode/Tree3" unique_id=673116314]
+transform = Transform3D(0.99998355, 0.005179007, -0.0025028612, -0.0051802117, 0.99998635, -0.00047555007, 0.002500366, 0.0004885029, 0.99999684, 0, 0, 0)
+mesh = SubResource("ArrayMesh_nnufw")
+
+[node name="Tree EZTree1_Large009_leaves_009_1" type="MeshInstance3D" parent="2503230404c048ac8f52c7790943fd2a_fbx/RootNode/Tree3" unique_id=1213356035]
+transform = Transform3D(0.99998355, 0.0051790075, -0.0025028614, -0.0051802117, 0.99998635, -0.00047555007, 0.002500366, 0.0004885029, 0.99999684, 0, 0, 0)
+mesh = SubResource("ArrayMesh_nnufw")
+
+[node name="Tree EZTree1_Large009_branches_009_0" type="MeshInstance3D" parent="2503230404c048ac8f52c7790943fd2a_fbx/RootNode/Tree3" unique_id=21646299]
 mesh = SubResource("ArrayMesh_hm5n3")
 
 [node name="Tree2" type="Node3D" parent="2503230404c048ac8f52c7790943fd2a_fbx/RootNode" unique_id=547960141]
